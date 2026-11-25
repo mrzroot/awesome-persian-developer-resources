@@ -1,6 +1,6 @@
 /* awesome-persian-developer-resources identity: "card catalogue". Blush + pomegranate (oxblood night), Playfair Display, drifting index cards, fanned stat cards. */
-@font-face{font-family:'Playfair';src:url(fonts/playfair-display-700.woff2) format('woff2');font-weight:700 900;font-style:normal;font-display:swap}
-@font-face{font-family:'Playfair';src:url(fonts/playfair-display-700-italic.woff2) format('woff2');font-weight:700 900;font-style:italic;font-display:swap}
+
+
 html[data-theme=light]:root{--paper:#fbeef1;--paper2:#f5dde4;--card:#fffafb;--ink:#2a0f1a;--ink2:#5a3342;--mut:#8a6272;--rule:#d9a9b9;--c1:#c4185c;--c4:#f5b8cb;--slab:#f5dde4;--slab-fg:#2a0f1a}
 html[data-theme=dark]:root{--paper:#17090f;--paper2:#220f19;--card:#2a1421;--ink:#fbe9ef;--ink2:#e1bfcc;--mut:#b2899a;--rule:#5b2a40;--c1:#ff5c97;--c4:#7a2145}
 body{background:var(--paper)}

@@ -18,7 +18,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>(function(){var d=document.documentElement,l='fa';try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('mrz-lang')||'fa'}catch(e){}if(l!=='en')l='fa';d.lang=l;d.dir=l==='fa'?'rtl':'ltr';d.setAttribute('data-lang',l)})()</script>
 <style>
-@font-face{font-family:Vazirmatn;src:url(fonts/vazirmatn-arabic.woff2) format('woff2');font-weight:400 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+
 :root{--paper:#f7f1e6;--paper2:#efe6d6;--card:#fffdf8;--ink:#141210;--ink2:#3b352e;--mut:#6f665b;--rule:#141210;
 --c1:#ff5a36;--c2:#3d7bff;--c3:#2bb673;--c4:#ffc83d;--c5:#a25bff;--c6:#ff3d8b;--c7:#9b6508;
 --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,Vazirmatn,sans-serif;--fa:Vazirmatn,"Segoe UI",Tahoma,sans-serif;--serif:Georgia,"Times New Roman",serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
@@ -206,7 +206,9 @@ html[data-theme] .tool[style*="c4"] h3 i,html[data-theme] .tool[style*="c4"] .wt
 html[data-theme=dark] h1 .mk{color:#fff7e6;background:linear-gradient(transparent 58%,rgba(232,176,75,.42) 58%,rgba(232,176,75,.42) 92%,transparent 92%)}
 html[data-theme=light] [style*="--c4"] .go,html[data-theme=light] [style*="--c4"] .no{color:#8a5c0c}
 </style>
-<link rel="preload" href="fonts/playfair-display-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/playfair-display-700-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="identity.css"></head>
+<link rel="stylesheet" href="identity.css"><link rel="preload" href="fonts/Vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="redesign.css">
+</head>
 <body>
 <header class="mast"><div class="wrap">
   <a class="logo" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="6" fill="#ff5a36"/><rect x="34" y="2" width="28" height="28" rx="6" fill="#ffc83d"/><rect x="2" y="34" width="28" height="28" rx="6" fill="#2bb673"/><rect x="34" y="34" width="28" height="28" rx="6" fill="#3d7bff"/></svg><span lang="en">Awesome Persian Dev</span><span lang="fa">منابع توسعه‌دهندگان فارسی</span></a>
@@ -224,6 +226,7 @@ html[data-theme=light] [style*="--c4"] .go,html[data-theme=light] [style*="--c4"
 <main>
 <section class="hero"><div class="wrap">
   <div>
+    <div class="studio-index"><b>02</b><span lang="en">FIELD INDEX</span><span lang="fa">راهنمای میدانی</span></div>
     <div class="kicker"><b>CC0</b><span lang="en">Curated index · Issue #1</span><span lang="fa">فهرست گلچین‌شده · شمارهٔ ۱</span></div>
     <h1><span lang="en">The <span class="mk">awesome</span> list for <em>Persian</em> developers.</span><span lang="fa">فهرست <span class="mk">عالی</span> برای توسعه‌دهندگان <em>فارسی‌زبان</em>.</span></h1>
     <p class="lead"><span lang="en">Developer DNS, Iranian APIs, Python packages, Persian fonts and Jalali date pickers, Persian NLP models, payment and SMS SDKs, and roadmaps, gathered in one public-domain list. Search it right here.</span><span lang="fa">DNSهای توسعه‌دهنده، APIهای ایرانی، پکیج‌های پایتون، فونت‌های فارسی و دیت‌پیکرهای شمسی، مدل‌های پردازش زبان فارسی، SDKهای پرداخت و پیامک و نقشه‌های راه؛ همه در یک فهرست با مالکیت عمومی. همین‌جا جستجو کنید.</span></p>
@@ -287,7 +290,8 @@ html[data-theme=light] [style*="--c4"] .go,html[data-theme=light] [style*="--c4"
     <div class="cc0"><b>CC0 1.0</b><p><span lang="en">The list is public domain. Copy it, translate it, ship it in your docs. No attribution needed (but a ★ helps others find it).</span><span lang="fa">این فهرست مالکیت عمومی است. کپی کنید، ترجمه کنید و در مستنداتتان بگذارید؛ ذکر منبع لازم نیست (ولی یک ★ به دیده‌شدنش کمک می‌کند).</span></p></div>
   </div>
   <div>
-    <details open><summary><span lang="en">Where does this data come from?</span><span lang="fa">داده‌های این صفحه از کجا می‌آید؟</span></summary><p><span lang="en">From the repository's README. This page is a searchable view of the same list; the README is the source of truth.</span><span lang="fa">از README مخزن. این صفحه نمای قابل جستجوی همان فهرست است و مرجع اصلی README است.</span></p></details>
+    <details><summary><span lang="en">How should I evaluate a resource before adopting it?</span><span lang="fa">قبل از استفاده از یک منبع چه چیزهایی را بررسی کنم؟</span></summary><p><span lang="en">Check ownership, current official docs, maintenance or service status, terms and any applicable license. Test it with non-sensitive sample data first. If a link breaks, report the entry and a maintained replacement if one exists.</span><span lang="fa">مالک و مستندات رسمی، وضعیت نگهداری، شرایط و مجوز را بررسی کنید. ابتدا با دادهٔ آزمایشی غیرحساس امتحان کنید. برای پیوند خراب، نام منبع و در صورت امکان جایگزین معتبر را گزارش کنید.</span></p></details>
+  <details open><summary><span lang="en">Where does this data come from?</span><span lang="fa">داده‌های این صفحه از کجا می‌آید؟</span></summary><p><span lang="en">From the repository's README. This page is a searchable view of the same list; the README is the source of truth.</span><span lang="fa">از README مخزن. این صفحه نمای قابل جستجوی همان فهرست است و مرجع اصلی README است.</span></p></details>
     <details><summary><span lang="en">Are the developer DNS services safe?</span><span lang="fa">DNSهای توسعه‌دهنده امن‌اند؟</span></summary><p><span lang="en">They are third-party resolvers that see the domains you look up. Use them for package registries and build tooling, not as a privacy tool, and check each provider's site because addresses change.</span><span lang="fa">این‌ها ریزالورهای شخص ثالث‌اند و دامنه‌هایی را که جستجو می‌کنید می‌بینند. از آن‌ها برای رجیستری پکیج‌ها و ابزار بیلد استفاده کنید، نه برای حریم خصوصی، و چون آدرس‌ها تغییر می‌کنند سایت هر سرویس را چک کنید.</span></p></details>
     <details><summary><span lang="en">Is this list affiliated with any of these companies?</span><span lang="fa">این فهرست وابسته به این شرکت‌هاست؟</span></summary><p><span lang="en">No. It's an independent, community list with no sponsored entries. Names and trademarks belong to their owners.</span><span lang="fa">نه. فهرستی مستقل و جامعه‌محور است و هیچ مورد تبلیغاتی ندارد. نام‌ها و نشان‌ها متعلق به صاحبانشان است.</span></p></details>
     <details><summary><span lang="en">Something is outdated or broken. What now?</span><span lang="fa">چیزی قدیمی یا خراب است. چه کنم؟</span></summary><p><span lang="en">Open an issue or a PR that fixes or removes it. Corrections are as welcome as additions.</span><span lang="fa">یک Issue یا PR برای اصلاح یا حذفش باز کنید. اصلاح‌ها به اندازهٔ افزوده‌ها ارزشمندند.</span></p></details>
