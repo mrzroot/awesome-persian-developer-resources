@@ -1,4 +1,4 @@
-<p align="center"><img src=".github/assets/banner.svg" alt="Awesome Persian Dev: Curated tools, APIs and guides for Persian-speaking developers" width="100%"></p>
+<p align="center"><a href="https://mrzroot.github.io/awesome-persian-developer-resources/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/mrz-banner-dark.svg"><img src=".github/assets/mrz-banner-light.svg" alt="Awesome Persian Dev: Curated tools, APIs and guides for Persian-speaking developers" width="100%"></picture></a></p>
 
 <p align="center">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/mrzroot/awesome-persian-developer-resources?style=flat-square"></a>
