@@ -6,6 +6,9 @@ see the [commit history](https://github.com/mrzroot/awesome-persian-developer-re
 
 ## [Unreleased]
 
+### Added
+- awesome-persian-dev-tools entry in the learning resources section.
+
 ### Changed
 - README rewritten: banner, plain-language introduction, quick start and contributing sections.
 - Added issue templates and this changelog.
