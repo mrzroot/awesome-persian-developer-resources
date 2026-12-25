@@ -8,6 +8,7 @@ see the [commit history](https://github.com/mrzroot/awesome-persian-developer-re
 
 ### Added
 - awesome-persian-dev-tools entry in the learning resources section.
+- Faraz SMS entry in the payments and SMS section.
 
 ### Changed
 - README rewritten: banner, plain-language introduction, quick start and contributing sections.
